@@ -1,0 +1,13 @@
+# Conda environment for ref_image scripts (histogram matching, RBC analysis).
+# Create: conda env create -f ref_image/environment_scnhm.yml
+# Activate: conda activate scnhm
+
+name: scnhm
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.9.18
+  - numpy
+  - scipy
+  - scikit-image
